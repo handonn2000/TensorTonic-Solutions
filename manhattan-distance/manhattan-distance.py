@@ -4,4 +4,4 @@ def manhattan_distance(x: list, y: list) -> float:
     x = np.asarray(x, dtype=float)
     y = np.asarray(y, dtype=float)
     
-    return sum(np.abs(x-y))
+    return np.linalg.norm(x-y, ord=1)
